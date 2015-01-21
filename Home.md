@@ -4,7 +4,7 @@
 
 ## 使用
 
-* 安裝 node.js
+* 安裝 [node.js](node.js)
 * 安裝其他必要套件
  
 ### WebBook
