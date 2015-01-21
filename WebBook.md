@@ -18,3 +18,7 @@ npm start
 ```
 
 就能以瀏覽器打開 [localhost:8080](http://localhost:8080) 預覽 WebBook 。
+
+## 注意事項
+
+按開發的狀況，可能必須在本機啟動 [cnl](cnl) ，否則 WebBook 會連往開發用的 [cnl.linode.caasih.net/books/](http://cnl.linode.caasih.net/books/) 取得書籍列表。
