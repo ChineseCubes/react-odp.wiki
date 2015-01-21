@@ -1,9 +1,6 @@
-Welcome to the react-odp wiki!
+歡迎來到 react-odp wiki ！
 
-## 概要
-
-本系統分為兩部分： WebBook 與 EPUB 生成。  
-注意：這是一個還在開發中的系統。
+本系統分為兩部分： WebBook 與 EPUB 生成。
 
 ## 使用
 
