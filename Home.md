@@ -5,17 +5,17 @@
 ## 使用
 
 * 安裝 [node.js](node.js)
-* 安裝其他必要套件
+* 執行 `npm install` 安裝其他必要套件
  
 ### WebBook
 
-* 以瀏覽器預覽 WebBook
+* 以瀏覽器預覽 [WebBook](WebBook)
 
 ### 產生 EPUB
 
-* 安裝 LiveScript
-* 以 `pack.ls` 產生 EPUB 電子書
+* 安裝 [LiveScript](LiveScript)
+* 以 `pack.ls` [產生 EPUB 電子書](#)
 
 ## 開發
 
-* 系統架構
+* [系統架構](#)
