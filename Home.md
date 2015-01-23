@@ -7,7 +7,7 @@
 - LibreOffice Impress製作出的[ODP](ODP)
 - [VTT](WebVTT)
 - MP3檔案
-- 輸入Metadata
+- 輸入[Metadata](Metadata)
 
 2 透過[odp2json](odp2json)處理
 
