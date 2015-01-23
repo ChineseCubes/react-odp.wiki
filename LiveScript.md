@@ -8,4 +8,5 @@ npm i -g LiveScript
 
 ## 更多
 
+* [CoCo - additions](https://github.com/satyr/coco/wiki/additions) 介紹 LiveScript 的前身 CoCo 相對於 CoffeeScript 新增了哪些功能。
 * [LiveScript.net](http://livescript.net)
