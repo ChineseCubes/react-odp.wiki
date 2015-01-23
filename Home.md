@@ -1,32 +1,49 @@
+[CC系統目前的構成圖](https://www.dropbox.com/s/2nv78rhl3az0qka/CC%20System%20Structure.001.png)
 
-![](https://www.dropbox.com/s/2nv78rhl3az0qka/CC%20System%20Structure.001.png)
-## React-odp的目的
+現有的結構：
 
-react-odp的目的是將LibreOffice Impress簡報文件處理成分頁媒體，並加入：
+1 由John所開發的PHP上傳
 
-- ChineseCubes的漢字學習介面
-- 基於WebVTT[react-vtt](react-vtt)與MP3音檔的全冊朗讀功能
+- LibreOffice Impress製作出的[ODP](ODP)
+- [VTT](WebVTT)
+- MP3檔案
+- 輸入Metadata
 
-產生出：
+2 透過[odp2json](odp2json)處理
 
-- 可以瀏覽器直接開啟的Web版本電子書
-- EPUB 3 Fixed Layout
+3 透過???取得字詞義，整理為json等資料。
+
+4 之後透過[cnl](cnl) API Proxy
+
+- 整理成[react-odp](react-odp)可用的資料格式
+- 利用MoeDict API產生出dict.json
+
+5 [react-odp](react-odp)利用
+
+- 4的資料產生出Web版本。
+- 並使用3的資料產生出EPUB檔案。
 
 ***
 
-### 需要套件
+[第一階段修整構成圖](https://www.dropbox.com/s/m6x4i6yqvrv7ki7/CC%20System%20Structure.002.png)
+
+第一階段主要修改5產生EPUB的資料，與Web版本一樣使用3的資料製作。
+
+***
+
+[第二階段修整構成圖](https://www.dropbox.com/s/o06uilvww3xdngu/CC%20System%20Structure.003.png)
+
+第二階段主要將4整合到前方PHP中，一次轉出所需的資料。
+
+***
+
+[新功能開發](https://www.dropbox.com/s/twerqyvrctjcvm3/CC%20System%20Structure.004.png?dl=0)
+
+
+
+***
+
+### react-odp需要套件
 
 * [node.js](node.js)
 * [LiveScript](LiveScript)
-
-***
-
-### 使用方式
-
-本系統分為兩部分： WebBook 與 EPUB 生成。
- 
-#### WebBook
-
-* 以瀏覽器預覽 [WebBook](WebBook)
-
-#### 產生 EPUB
