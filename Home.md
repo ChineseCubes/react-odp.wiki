@@ -2,8 +2,8 @@
 
 react-odp的目的是將LibreOffice Impress簡報文件處理成分頁媒體，並加入：
 
-- ChineseCubes的漢字學習介面
-- 基於WebVTT與MP3音檔的全冊朗讀功能
+- ChineseCubes的漢字學習介面（）
+- 基於WebVTT[react-vtt](react-vtt)與MP3音檔的全冊朗讀功能
 
 產生出：
 
@@ -28,4 +28,3 @@ react-odp的目的是將LibreOffice Impress簡報文件處理成分頁媒體，�
 * 以瀏覽器預覽 [WebBook](WebBook)
 
 #### 產生 EPUB
-
