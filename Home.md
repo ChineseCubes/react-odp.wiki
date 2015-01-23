@@ -1,21 +1,31 @@
-歡迎來到 react-odp wiki ！
+## React-odp的目的
+
+react-odp的目的是將LibreOffice Impress簡報文件處理成分頁媒體，並加入：
+
+- ChineseCubes的漢字學習介面
+- 基於WebVTT與MP3音檔的全冊朗讀功能
+
+產生出：
+
+- 可以瀏覽器直接開啟的Web版本電子書
+- EPUB 3 Fixed Layout
+
+***
+
+### 需要套件
+
+* [node.js](node.js)
+* [LiveScript](LiveScript)
+
+***
+
+### 使用方式
 
 本系統分為兩部分： WebBook 與 EPUB 生成。
-
-## 使用
-
-* 安裝 [node.js](node.js)
-* 執行 `npm install` 安裝其他必要套件
  
-### WebBook
+#### WebBook
 
 * 以瀏覽器預覽 [WebBook](WebBook)
 
-### 產生 EPUB
+#### 產生 EPUB
 
-* 安裝 [LiveScript](LiveScript)
-* 以 `pack.ls` [產生 EPUB 電子書](#)
-
-## 開發
-
-* [系統架構](#)
