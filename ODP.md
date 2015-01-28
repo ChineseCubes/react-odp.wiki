@@ -17,6 +17,6 @@ ODP檔案是利用[LibreOffice](https://zh-tw.libreoffice.org)中Impress簡報�
 
 透過PHP整理後將xml壓縮轉出。所需資料多半來自 `content.xml` 和 `styles.xml` 。
 
-## 參考資料
+### 參考資料
 
 * [OASIS OpenDocument Essentials](http://books.evc-cit.info/)
