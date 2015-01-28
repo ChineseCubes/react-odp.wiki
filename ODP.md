@@ -24,3 +24,4 @@ ODP檔案是利用[LibreOffice](https://zh-tw.libreoffice.org)中Impress簡報�
 ### 延伸功能
 
 - [ ] 支援2048 x 1536的retina解析度圖片。
+- [ ] [透過長寬比例（cm）自動輸入ViewPort數值，以支援多種類型的出版品](https://github.com/ChineseCubes/react-odp/issues/15)。
