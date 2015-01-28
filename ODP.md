@@ -23,4 +23,4 @@ ODP檔案是利用[LibreOffice](https://zh-tw.libreoffice.org)中Impress簡報�
 
 ### 延伸功能
 
-[ ] 支援2048 x 1536的retina解析度圖片。
+- [ ] 支援2048 x 1536的retina解析度圖片。
