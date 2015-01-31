@@ -2,7 +2,6 @@
 
 - Book Title --> must
 
-- Coverage --> delete
 
 - Creator/Author --> must
   up to 3 
@@ -21,41 +20,35 @@ roles
 
 - Release/print/update Date  --> timestamp
 
-
      dcterms:modified YYYY-MM-DDThh:mm:ssZ
-
-
-- Description  --> option
-
-- Format  --> delete
-
-
-    application/epub+zip
-
 
 -  ISBN  --> must 
 
-
     未輸入： urn:uuid:xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx - 
-    輸入後： urn:isbn:9572956728173
 
+    輸入後： urn:isbn:9572956728173
 
 - Language --> must
 
-
     繁體中文 zh-Hant-TW
-    簡體中文 zh-Hans-CN
 
+    簡體中文 zh-Hans-CN
 
 - Publisher  --> must
 
-- Relation  --> delete
+## Option Metadata
 
+- Description  --> option
 - Rights  --> option
-
-- Source  --> delete
-
 - Subject  --> option
 
+## Delete Metadata
+
+- Source  --> delete
+- Relation  --> delete
 - Type --> delete
+- Coverage --> delete
+- Format  --> delete
+
+固定值：application/epub+zip
 
