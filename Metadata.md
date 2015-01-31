@@ -21,23 +21,31 @@ roles
 
 - Release/print/update Date  --> timestamp
 
+
      dcterms:modified YYYY-MM-DDThh:mm:ssZ
+
 
 - Description  --> option
 
 - Format  --> delete
 
+
     application/epub+zip
 
+
 -  ISBN  --> must 
+
 
     未輸入： urn:uuid:xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx - 
     輸入後： urn:isbn:9572956728173
 
+
 - Language --> must
+
 
     繁體中文 zh-Hant-TW
     簡體中文 zh-Hans-CN
+
 
 - Publisher  --> must
 
