@@ -15,13 +15,13 @@ Format
 
 roles
 
-* aut　 Author作者
-* trl　 Translator譯者
-* ill 　illustrator插畫
+    aut  Author 作者
+    trl  Translator 譯者
+    ill  illustrator 插畫
 
 - Release/print/update Date  --> timestamp
 
-      dcterms:modified YYYY-MM-DDThh:mm:ssZ
+     dcterms:modified YYYY-MM-DDThh:mm:ssZ
 
 - Description  --> option
 
@@ -36,8 +36,8 @@ roles
 
 - Language --> must
 
- 繁體中文（zh-Hant-TW）
- 簡體中文（zh-Hans- CN）
+    繁體中文 zh-Hant-TW
+    簡體中文 zh-Hans-CN
 
 - Publisher  --> must
 
@@ -50,5 +50,4 @@ roles
 - Subject  --> option
 
 - Type --> delete
-
 
