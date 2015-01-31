@@ -1,10 +1,12 @@
 - CID (固定產生)
 
+## Must Metadata
+
 - Book Title --> must
 
-
 - Creator/Author --> must
-  up to 3 
+
+最多三組
 
 Format
 
